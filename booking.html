@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking - Travel Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- الناف بار -->
+  <nav class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="assets/img/Logo (1).png" alt="Logo" class="h-10" />
+      </a>
+      <div class="hidden md:flex md:w-auto">
+        <ul class="flex flex-col md:flex-row items-center gap-6 font-medium">
+          <li><a href="index.html" class="hover:text-[#DF6951]">Home</a></li>
+          <li><a href="booking.html" class="text-[#DF6951] font-semibold">Booking</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- الفورم -->
+  <section class="max-w-3xl mx-auto mt-32 bg-white shadow-lg rounded-xl p-8">
+    <h1 class="text-2xl font-bold mb-6 text-center">Book Your Ticket</h1>
+    <form class="space-y-6">
+      <div>
+        <label class="block text-gray-700">Full Name</label>
+        <input type="text" class="w-full border rounded-lg p-3" placeholder="Enter your name" required />
+      </div>
+      <div>
+        <label class="block text-gray-700">Email</label>
+        <input type="email" class="w-full border rounded-lg p-3" placeholder="Enter your email" required />
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label class="block text-gray-700">From</label>
+          <input type="text" class="w-full border rounded-lg p-3" placeholder="City of departure" required />
+        </div>
+        <div>
+          <label class="block text-gray-700">To</label>
+          <input type="text" class="w-full border rounded-lg p-3" placeholder="Destination city" required />
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label class="block text-gray-700">Departure Date</label>
+          <input type="date" class="w-full border rounded-lg p-3" required />
+        </div>
+        <div>
+          <label class="block text-gray-700">Return Date</label>
+          <input type="date" class="w-full border rounded-lg p-3" />
+        </div>
+      </div>
+      <button type="submit"
+        class="w-full bg-[#DF6951] text-white py-3 rounded-lg hover:bg-[#c85a45] transition">
+        Confirm Booking
+      </button>
+    </form>
+  </section>
+
+  <section class="max-w-2xl mx-auto mt-32 bg-white shadow-lg rounded-xl p-8">
+    <h1 class="text-2xl font-bold mb-6 text-center">Contact Us</h1>
+    <form class="space-y-6">
+      <div>
+        <label class="block text-gray-700">Your Name</label>
+        <input type="text" class="w-full border rounded-lg p-3" placeholder="Enter your name" required />
+      </div>
+      <div>
+        <label class="block text-gray-700">Email</label>
+        <input type="email" class="w-full border rounded-lg p-3" placeholder="Enter your email" required />
+      </div>
+      <div>
+        <label class="block text-gray-700">Message</label>
+        <textarea class="w-full border rounded-lg p-3" rows="5" placeholder="Write your message..." required></textarea>
+      </div>
+      <button type="submit"
+        class="w-full bg-[#DF6951] text-white py-3 rounded-lg hover:bg-[#c85a45] transition">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+<!--footer-->
+<footer class="bg-white dark:bg-gray-900 mt-[100px]">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <h2 class="text-[40px]">Jadoo.</h2>
+            <p class="text-gray-500 dark:text-gray-400 font-medium">Book your trip in minute, get full
+Control for much longer.
+</p>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Company</h2>
+            <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                <li class="mb-4">
+                    <a href="#" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Careers</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Brand Center</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Blog</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help center</h2>
+            <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Discord Server</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Twitter</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Facebook</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
+            <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+       
+    </div>
+    
+    </div>
+</footer>
+<!--end footer-->
+</body>
+</html>

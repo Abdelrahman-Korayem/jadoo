@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:wght@200..1000&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="font-[Poppins]">
+    <!--start nav & hero section-->
+    <header>
+      <nav class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <!-- اللوجو -->
+    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="assets/img/Logo (1).png" alt="Logo" class="h-10" />
+    </a>
+
+    <!-- زرار الموبايل -->
+    <button data-collapse-toggle="navbar-default" type="button"
+      class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
+      aria-controls="navbar-default" aria-expanded="false">
+      <span class="sr-only">Open main menu</span>
+      <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M1 1h15M1 7h15M1 13h15" />
+      </svg>
+    </button>
+
+    <!-- اللينكات -->
+    <div class="hidden w-full md:flex md:w-auto" id="navbar-default">
+      <ul
+        class="flex flex-col md:flex-row items-center gap-6 font-medium mt-4 md:mt-0 md:space-x-8 rtl:space-x-reverse">
+        <li><a href="#"
+            class="py-2 px-3 text-gray-900 hover:text-[#DF6951] transition">Destinations</a></li>
+        <li><a href="#"
+            class="py-2 px-3 text-gray-900 hover:text-[#DF6951] transition">Hotels</a></li>
+        <li><a href="#"
+            class="py-2 px-3 text-gray-900 hover:text-[#DF6951] transition">Flights</a></li>
+        <li><a href="booking.html"
+            class="py-2 px-3 text-gray-900 hover:text-[#DF6951] transition">Bookings</a></li>
+        <li><a href="#"
+            class="py-2 px-3 text-gray-900 hover:text-[#DF6951] transition">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+      <section class="hero_section px-4">
+  <div class="container flex flex-col md:flex-row items-center">
+    
+   
+    <div class="contant w-full md:w-1/2">
+      <h4 class="text-[16px] sm:text-[18px] md:text-[20px] text-[#DF6951] mt-8 md:mt-[100px]">
+        Best Destinations around the world
+      </h4>
+
+      <h1
+        class="text-4xl sm:text-5xl md:text-6xl lg:text-[84px] tracking-tight text-[#181E4B] leading-snug md:leading-[89px] mt-4">
+        Travel, enjoy and live a new and full life
+      </h1>
+
+      <p class="text-[#5E6282] text-[14px] sm:text-[16px] leading-[26px] md:leading-[30px] mt-6">
+        Built Wicket longer admire do barton vanity itself do in it.
+        Preferred to sportsmen it engrossed listening. Park gate sell they
+        west hard for the.
+      </p>
+
+     
+      <div class="flex items-center gap-4 mt-6 flex-wrap">
+        <button type="button"
+          class="focus:outline-none text-white bg-yellow-400 hover:bg-yellow-500 
+                 focus:ring-4 focus:ring-yellow-300 font-medium rounded-lg 
+                 text-sm sm:text-base px-5 py-2.5 transition dark:focus:ring-yellow-900">
+          Find out more
+        </button>
+
+        <div class="flex items-center gap-3 cursor-pointer">
+          <img class="w-8 h-8 sm:w-10 sm:h-10" src="assets/img/Play button.png" alt="Play button" />
+          <p class="text-[16px] sm:text-[18px] md:text-[20px] font-medium text-[#181E4B] leading-tight">Play Demo</p>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="w-full md:w-1/2">
+      <div class="w-full mt-8 md:mt-[100px]">
+        <img src="assets/img/Image.png" alt="Hero Image" class="w-full h-auto" />
+      </div>
+    </div>
+  </div>
+</section>
+
+    </header>
+<!--end nav & hero section-->
+
+<!--start CATEGORY section-->
+<section class="catefory_section mt-[100px]">
+  <div class="container text-center ">
+    <h4 class="text-[#5E6282] text-[18px]">CATEGORY</h4>
+    <h2 class="text-[50px] text-[#14183E]">We Offer Best Services</h2>
+  </div>
+
+  
+  <div class="container flex flex-col md:flex-row flex-wrap justify-center items-stretch gap-6   ">
+
+    <div class="flex-1  bg-white border border-gray-200 rounded-lg shadow-sm 
+                dark:bg-gray-800 dark:border-gray-700 text-center p-5  mt-[20px]  md:mt-[100px]">
+      <a href="#">
+        <img class="mx-auto h-[100px]" src="assets/img/satellite-dish.png" alt="" />
+      </a>
+      <div class="p-5">
+        <h5 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">Calculated Weather</h5>
+        <p class="mb-3 text-gray-700 dark:text-gray-400">
+          Built Wicket longer admire do barton vanity itself do in it..
+        </p>
+      </div>
+    </div>
+
+ 
+    <div class="flex-1  bg-white border border-gray-200 rounded-lg shadow-sm 
+                dark:bg-gray-800 dark:border-gray-700 text-center p-5  mt-[20px]  md:mt-[100px]">
+      <a href="#">
+        <img class="mx-auto h-[100px]" src="assets/img/plane.png" alt="" />
+      </a>
+      <div class="p-5">
+        <h5 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">Best Flights</h5>
+        <p class="mb-3 text-gray-700 dark:text-gray-400">
+          Engrossed listening. Park gate sell they west hard for the.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="flex-1  bg-white border border-gray-200 rounded-lg shadow-sm 
+                dark:bg-gray-800 dark:border-gray-700 text-center p-5  mt-[20px]  md:mt-[100px]">
+      <a href="#">
+        <img class="mx-auto h-[100px]" src="assets/img/Group 50.png" alt="" />
+      </a>
+      <div class="p-5">
+        <h5 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">Local Events</h5>
+        <p class="mb-3 text-gray-700 dark:text-gray-400">
+          Barton vanity itself do in it. Preferd to men it engrossed listening. 
+        </p>
+      </div>
+    </div>
+
+   
+    <div class="flex-1  bg-white border border-gray-200 rounded-lg shadow-sm 
+                dark:bg-gray-800 dark:border-gray-700 text-center p-5 mt-[20px]  md:mt-[100px]">
+      <a href="#">
+        <img class="mx-auto h-[100px]" src="assets/img/Group 49.png" alt="" />
+      </a>
+      <div class="p-5">
+        <h5 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">Customization</h5>
+        <p class="mb-3 text-gray-700 dark:text-gray-400">
+          We deliver outsourced aviation services for military customers
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!--end CATEGORY section-->
+
+<!--start topSelling section-->
+<section class="toselling_section mt-[100px] z-2 mb-5">
+  <div class="container">
+    <!-- العنوان -->
+    <div class="head text-center">
+      <h5 class="text-[#5E6282] text-[18px]">Top Selling</h5>
+      <h2 class="text-[50px] text-[#14183E]">Top Destinations</h2>
+    </div>
+
+    <!-- الكروت -->
+    <div class="flex flex-col md:flex-row flex-wrap justify-center gap-6 mt-[100px]">
+      
+      <!-- كارت 1 -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden w-full sm:w-[300px]">
+        <div class="w-full">
+          <img class="w-full h-48 object-cover" src="assets/img/licensed-image.jpg" alt="Rome">
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-lg font-semibold text-[#1E1E1E]">Rome, Italy</span>
+            <span class="text-md font-bold text-[#5E6282]">$5,42k</span>
+          </div>
+          <div class="flex items-center text-gray-500 text-sm">
+            <i class="fa-solid fa-location-arrow mr-2 text-[#FF7D68]"></i>
+            <span>10 Days Trip</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- كارت 2 -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden w-full sm:w-[300px]">
+        <div class="w-full">
+          <img class="w-full h-48 object-cover" src="assets/img/licensed-image (1).jpg" alt="London">
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-lg font-semibold text-[#1E1E1E]">London, UK</span>
+            <span class="text-md font-bold text-[#5E6282]">$4.2k</span>
+          </div>
+          <div class="flex items-center text-gray-500 text-sm">
+            <i class="fa-solid fa-location-arrow mr-2 text-[#FF7D68]"></i>
+            <span>12 Days Trip</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- كارت 3 -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden w-full sm:w-[300px]">
+        <div class="w-full">
+          <img class="w-full h-48 object-cover" src="assets/img/Germany-Neuschwanstein-castle.webp" alt="Europe">
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-lg font-semibold text-[#1E1E1E]">Full Europe</span>
+            <span class="text-md font-bold text-[#5E6282]">$15k</span>
+          </div>
+          <div class="flex items-center text-gray-500 text-sm">
+            <i class="fa-solid fa-location-arrow mr-2 text-[#FF7D68]"></i>
+            <span>28 Days Trip</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!--end topSelling section-->
+
+
+<section class="relative isolate overflow-hidden bg-white px-6 py-24 sm:py-32 lg:px-8 z-0 ">
+
+  <div class="mx-auto max-w-2xl lg:max-w-4xl">
+    <img src="https://tailwindcss.com/plus-assets/img/logos/workcation-logo-indigo-600.svg" alt="" class="mx-auto h-12" />
+    <figure class="mt-10">
+      <blockquote class="text-center text-xl/8 font-semibold text-gray-900 sm:text-2xl/9">
+        <p>“On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”</p>
+      </blockquote>
+      <figcaption class="mt-10">
+        <img src="assets/img/123.png" alt="" class="mx-auto size-10 rounded-full" />
+        <div class="mt-4 flex items-center justify-center space-x-3 text-base">
+          <div class="font-semibold text-gray-900">Mike taylor</div>
+          <svg viewBox="0 0 2 2" width="3" height="3" aria-hidden="true" class="fill-gray-900">
+            <circle r="1" cx="1" cy="1" />
+          </svg>
+          <div class="text-gray-600">CEO of Red Button</div>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+
+
+
+<!--footer-->
+<footer class="bg-white dark:bg-gray-900">
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <h2 class="text-[40px]">Jadoo.</h2>
+            <p class="text-gray-500 dark:text-gray-400 font-medium">Book your trip in minute, get full
+Control for much longer.
+</p>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Company</h2>
+            <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                <li class="mb-4">
+                    <a href="#" class=" hover:underline">About</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Careers</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Brand Center</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Blog</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help center</h2>
+            <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Discord Server</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Twitter</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Facebook</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
+            <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+       
+    </div>
+    
+    </div>
+</footer>
+<!--end footer-->
+
+
+
+
+
+
+  </body>
+</html>
